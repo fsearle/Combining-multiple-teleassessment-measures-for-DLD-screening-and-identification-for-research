@@ -1,0 +1,9 @@
+Raw-score probability equation:
+logit(P[DLD_F]) = 23.568444750 -0.352447136*WordID -0.101831329*PassageComp -0.443391954*Elision +0.061658492*RANLetters
+P(DLD_F) = plogis(logit(P[DLD_F]))
+
+Threshold-based classification equation:
+Classification score = 25.263258662 -0.352447136*WordID -0.101831329*PassageComp -0.443391954*Elision +0.061658492*RANLetters
+Classify as DLD_F when Classification score >= 0; equivalently, P(DLD_F) >= 0.155144.
+
+Maximum equation-vs-LDA probability difference: 2.0817e-15

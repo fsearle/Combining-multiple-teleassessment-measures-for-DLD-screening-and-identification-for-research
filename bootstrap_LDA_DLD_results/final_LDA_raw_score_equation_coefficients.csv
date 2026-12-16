@@ -1,0 +1,11 @@
+"term","coefficient"
+"(Intercept)",1.66977467285827
+"WordID",-0.0821023744152805
+"WordAttack",-0.0690304142530575
+"RANLetters",0.13156543357137
+"Spelling",-0.055912828160898
+".modality_online",-2.09282159433314
+"WordID_x_online",-0.0385394485128967
+"WordAttack_x_online",0.143610929449158
+"RANLetters_x_online",-0.0722881317824885
+"Spelling_x_online",0.140562986012651

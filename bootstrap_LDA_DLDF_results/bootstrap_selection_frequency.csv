@@ -1,0 +1,140 @@
+"candidate_set","times_selected","selection_frequency"
+"WordID + Elision + DigitSpanSequencing + WJ_RAW_Correct",44,0.088
+"WordAttack + PassageComp + Elision + DigitSpanBackwards",26,0.052
+"WordID + Elision + DigitSpanBackwards + WJ_RAW_Correct",24,0.048
+"WordID + PassageComp + Elision + DigitSpanSequencing",22,0.044
+"WordID + PassageComp + Blending + WJ_RAW_Correct",19,0.038
+"WordID + Blending + DigitSpanBackwards + WJ_RAW_Correct",15,0.03
+"WordID + Elision + DigitSpanBackwards + RANNumbers",12,0.024
+"WordID + PassageComp + DigitSpanSequencing + WJ_RAW_Correct",11,0.022
+"WordID + Elision + Blending + DigitSpanBackwards",10,0.02
+"WordID + Elision + Blending + WJ_RAW_Correct",10,0.02
+"WordID + PassageComp + Elision + DigitSpanBackwards",10,0.02
+"WordID + PassageComp + Elision + WJ_RAW_Correct",10,0.02
+"WordID + PassageComp + Blending + DigitSpanSequencing",9,0.018
+"WordID + PassageComp + DigitSpanBackwards + WJ_RAW_Correct",9,0.018
+"WordID + Elision + NWR + DigitSpanBackwards",8,0.016
+"WordID + PassageComp + Elision + RANLetters",8,0.016
+"WordID + DigitSpanBackwards + WJ_RAW_Correct + RANNumbers",7,0.014
+"WordID + Elision + DigitSpanSequencing + RANNumbers",7,0.014
+"WordID + PassageComp + NWR + WJ_RAW_Correct",7,0.014
+"WordAttack + PassageComp + Blending + DigitSpanForwards",6,0.012
+"WordID + Elision + DigitSpanBackwards + RANLetters",6,0.012
+"WordID + Elision + DigitSpanSequencing + RAN2Set",6,0.012
+"WordID + NWR + DigitSpanBackwards + WJ_RAW_Correct",6,0.012
+"WordID + PassageComp + DigitSpanForwards + WJ_RAW_Correct",6,0.012
+"WordAttack + PassageComp + NWR + DigitSpanBackwards",5,0.01
+"WordID + Blending + DigitSpanSequencing + RANLetters",5,0.01
+"WordID + DigitSpanSequencing + WJ_RAW_Correct + RANLetters",5,0.01
+"WordID + Elision + NWR + WJ_RAW_Correct",5,0.01
+"WordID + PassageComp + Blending + DigitSpanForwards",5,0.01
+"WordID + PassageComp + WJ_RAW_Correct + RANLetters",5,0.01
+"WordID + Blending + DigitSpanForwards + RANLetters",4,0.008
+"WordID + DigitSpanBackwards + WJ_RAW_Correct + RANLetters",4,0.008
+"WordID + Elision + Blending + DigitSpanSequencing",4,0.008
+"WordID + Elision + WJ_RAW_Correct + RANLetters",4,0.008
+"WordID + Elision + WJ_RAW_Correct + RANNumbers",4,0.008
+"WordID + WordAttack + PassageComp + DigitSpanBackwards",4,0.008
+"WordAttack + PassageComp + Blending + DigitSpanBackwards",3,0.006
+"WordID + Blending + DigitSpanForwards + WJ_RAW_Correct",3,0.006
+"WordID + Blending + WJ_RAW_Correct + RANLetters",3,0.006
+"WordID + DigitSpanSequencing + WJ_RAW_Correct",3,0.006
+"WordID + Elision + DigitSpanBackwards + RAN2Set",3,0.006
+"WordID + PassageComp + Elision + RANNumbers",3,0.006
+"WordID + WordAttack + PassageComp + Elision",3,0.006
+"WordID + WordAttack + PassageComp + NWR",3,0.006
+"WordID + WordAttack + PassageComp + WJ_RAW_Correct",3,0.006
+"PassageComp + Elision + DigitSpanBackwards + RANLetters",2,0.004
+"PassageComp + Elision + DigitSpanSequencing + RAN2Set",2,0.004
+"WordAttack + PassageComp + Blending + DigitSpanSequencing",2,0.004
+"WordAttack + PassageComp + Elision + DigitSpanForwards",2,0.004
+"WordAttack + PassageComp + Elision + DigitSpanSequencing",2,0.004
+"WordAttack + PassageComp + Elision + WJ_RAW_Correct",2,0.004
+"WordAttack + PassageComp + NWR + DigitSpanSequencing",2,0.004
+"WordID + Blending + DigitSpanBackwards + RAN2Set",2,0.004
+"WordID + Blending + WJ_RAW_Correct",2,0.004
+"WordID + DigitSpanBackwards + WJ_RAW_Correct",2,0.004
+"WordID + DigitSpanBackwards + WJ_RAW_Correct + RAN2Set",2,0.004
+"WordID + Elision + DigitSpanForwards + RANLetters",2,0.004
+"WordID + Elision + DigitSpanForwards + WJ_RAW_Correct",2,0.004
+"WordID + Elision + DigitSpanSequencing + RANLetters",2,0.004
+"WordID + NWR + DigitSpanSequencing + WJ_RAW_Correct",2,0.004
+"WordID + PassageComp + DigitSpanForwards",2,0.004
+"WordID + PassageComp + DigitSpanForwards + RAN2Set",2,0.004
+"WordID + PassageComp + DigitSpanSequencing + RANLetters",2,0.004
+"WordID + PassageComp + Elision + DigitSpanForwards",2,0.004
+"WordID + PassageComp + Elision + RAN2Set",2,0.004
+"WordID + PassageComp + WJ_RAW_Correct",2,0.004
+"WordID + WordAttack + DigitSpanBackwards + RAN2Set",2,0.004
+"WordID + WordAttack + DigitSpanBackwards + RANLetters",2,0.004
+"WordID + WordAttack + DigitSpanBackwards + RANNumbers",2,0.004
+"WordID + WordAttack + DigitSpanForwards + RAN2Set",2,0.004
+"WordID + WordAttack + Elision + WJ_RAW_Correct",2,0.004
+"WordID + WordAttack + PassageComp + DigitSpanForwards",2,0.004
+"Blending + NWR + DigitSpanSequencing + WJ_RAW_Correct",1,0.002
+"Elision + DigitSpanSequencing + WJ_RAW_Correct",1,0.002
+"PassageComp + Blending + DigitSpanBackwards + RAN2Set",1,0.002
+"PassageComp + Blending + DigitSpanSequencing",1,0.002
+"PassageComp + Blending + NWR + DigitSpanBackwards",1,0.002
+"PassageComp + DigitSpanBackwards + WJ_RAW_Correct + RAN2Set",1,0.002
+"PassageComp + DigitSpanSequencing + WJ_RAW_Correct + RANLetters",1,0.002
+"PassageComp + Elision + Blending + DigitSpanSequencing",1,0.002
+"PassageComp + Elision + DigitSpanBackwards + RAN2Set",1,0.002
+"PassageComp + Elision + DigitSpanForwards + WJ_RAW_Correct",1,0.002
+"PassageComp + Elision + DigitSpanSequencing",1,0.002
+"PassageComp + Elision + DigitSpanSequencing + RANLetters",1,0.002
+"PassageComp + Elision + DigitSpanSequencing + RANNumbers",1,0.002
+"PassageComp + Elision + DigitSpanSequencing + WJ_RAW_Correct",1,0.002
+"PassageComp + Elision + WJ_RAW_Correct + RANLetters",1,0.002
+"WordAttack + Elision + Blending + DigitSpanSequencing",1,0.002
+"WordAttack + PassageComp + Blending + WJ_RAW_Correct",1,0.002
+"WordAttack + PassageComp + DigitSpanForwards",1,0.002
+"WordAttack + PassageComp + DigitSpanForwards + RANLetters",1,0.002
+"WordAttack + PassageComp + DigitSpanForwards + WJ_RAW_Correct",1,0.002
+"WordAttack + PassageComp + DigitSpanSequencing + WJ_RAW_Correct",1,0.002
+"WordAttack + PassageComp + NWR + WJ_RAW_Correct",1,0.002
+"WordID + Blending + DigitSpanBackwards + RANNumbers",1,0.002
+"WordID + Blending + DigitSpanSequencing + RANNumbers",1,0.002
+"WordID + Blending + DigitSpanSequencing + WJ_RAW_Correct",1,0.002
+"WordID + Blending + NWR + DigitSpanForwards",1,0.002
+"WordID + Blending + NWR + RANLetters",1,0.002
+"WordID + Blending + NWR + WJ_RAW_Correct",1,0.002
+"WordID + Blending + WJ_RAW_Correct + RAN2Set",1,0.002
+"WordID + Blending + WJ_RAW_Correct + RANNumbers",1,0.002
+"WordID + DigitSpanBackwards",1,0.002
+"WordID + DigitSpanBackwards + RANNumbers",1,0.002
+"WordID + DigitSpanForwards + RANLetters",1,0.002
+"WordID + DigitSpanForwards + WJ_RAW_Correct + RAN2Set",1,0.002
+"WordID + DigitSpanSequencing + RANLetters",1,0.002
+"WordID + DigitSpanSequencing + WJ_RAW_Correct + RAN2Set",1,0.002
+"WordID + DigitSpanSequencing + WJ_RAW_Correct + RANNumbers",1,0.002
+"WordID + Elision + Blending + RANLetters",1,0.002
+"WordID + Elision + DigitSpanForwards + RANNumbers",1,0.002
+"WordID + Elision + DigitSpanSequencing",1,0.002
+"WordID + Elision + NWR + RANLetters",1,0.002
+"WordID + Elision + WJ_RAW_Correct + RAN2Set",1,0.002
+"WordID + NWR + DigitSpanBackwards + RAN2Set",1,0.002
+"WordID + NWR + DigitSpanSequencing + RANLetters",1,0.002
+"WordID + PassageComp + Blending + DigitSpanBackwards",1,0.002
+"WordID + PassageComp + Blending + RANLetters",1,0.002
+"WordID + PassageComp + Blending + RANNumbers",1,0.002
+"WordID + PassageComp + DigitSpanBackwards + RANLetters",1,0.002
+"WordID + PassageComp + DigitSpanBackwards + RANNumbers",1,0.002
+"WordID + PassageComp + DigitSpanSequencing",1,0.002
+"WordID + PassageComp + Elision + Blending",1,0.002
+"WordID + PassageComp + Elision + NWR",1,0.002
+"WordID + PassageComp + NWR + DigitSpanForwards",1,0.002
+"WordID + PassageComp + NWR + DigitSpanSequencing",1,0.002
+"WordID + PassageComp + WJ_RAW_Correct + RANNumbers",1,0.002
+"WordID + WJ_RAW_Correct + RAN2Set",1,0.002
+"WordID + WordAttack + Blending + DigitSpanBackwards",1,0.002
+"WordID + WordAttack + DigitSpanBackwards",1,0.002
+"WordID + WordAttack + DigitSpanBackwards + WJ_RAW_Correct",1,0.002
+"WordID + WordAttack + DigitSpanForwards",1,0.002
+"WordID + WordAttack + DigitSpanSequencing + RANLetters",1,0.002
+"WordID + WordAttack + Elision + DigitSpanSequencing",1,0.002
+"WordID + WordAttack + Elision + RANLetters",1,0.002
+"WordID + WordAttack + NWR + RAN2Set",1,0.002
+"WordID + WordAttack + NWR + WJ_RAW_Correct",1,0.002
+"WordID + WordAttack + PassageComp + Blending",1,0.002
+"WordID + WordAttack + PassageComp + RAN2Set",1,0.002

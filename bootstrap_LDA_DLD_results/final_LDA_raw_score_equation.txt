@@ -1,0 +1,9 @@
+Raw-score probability equation:
+logit(P[DLD]) = 1.669774673 -0.082102374*WordID -0.069030414*WordAttack +0.131565434*RANLetters -0.055912828*Spelling -2.092821594*.modality_online -0.038539449*WordID_x_online +0.143610929*WordAttack_x_online -0.072288132*RANLetters_x_online +0.140562986*Spelling_x_online
+P(DLD) = plogis(logit(P[DLD]))
+
+Threshold-based classification equation:
+Classification score = 3.544300959 -0.082102374*WordID -0.069030414*WordAttack +0.131565434*RANLetters -0.055912828*Spelling -2.092821594*.modality_online -0.038539449*WordID_x_online +0.143610929*WordAttack_x_online -0.072288132*RANLetters_x_online +0.140562986*Spelling_x_online
+Classify as DLD when Classification score >= 0; equivalently, P(DLD) >= 0.133019.
+
+Maximum equation-vs-LDA probability difference: 2.8344e-13
